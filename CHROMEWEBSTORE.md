@@ -5,7 +5,7 @@
 ## Store Listing
 
 **Extension Name** [REQUIRED]
-TimeWorth
+TimeWorth: Price in Work Hours
 
 **Short Description** [REQUIRED]
 See Amazon prices as equivalent working hours based on your salary.

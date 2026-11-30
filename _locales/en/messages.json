@@ -1,0 +1,80 @@
+{
+  "extDescription": {
+    "message": "See Amazon prices in terms of your working time."
+  },
+  "popupTitle": {
+    "message": "TimeWorth"
+  },
+  "popupSubtitle": {
+    "message": "See what purchases cost in working time."
+  },
+  "salaryPeriod": {
+    "message": "Salary period"
+  },
+  "salaryPeriodSelector": {
+    "message": "Salary period selector"
+  },
+  "annual": {
+    "message": "Annual"
+  },
+  "monthly": {
+    "message": "Monthly"
+  },
+  "netSalaryLabel": {
+    "message": "Net salary amount"
+  },
+  "currencySelector": {
+    "message": "Currency selector"
+  },
+  "netSalaryHelp": {
+    "message": "Enter your net salary (what you actually receive in hand)."
+  },
+  "weeklyHoursLabel": {
+    "message": "Weekly work hours"
+  },
+  "weeklyHoursSuffix": {
+    "message": "hrs"
+  },
+  "weeklyHoursHelp": {
+    "message": "Typical hours worked per week."
+  },
+  "hourlyRateLabel": {
+    "message": "Estimated hourly rate"
+  },
+  "hourlyRateSuffix": {
+    "message": "hr"
+  },
+  "saveButton": {
+    "message": "Save settings"
+  },
+  "successToast": {
+    "message": "Settings saved successfully!"
+  },
+  "saveErrorToast": {
+    "message": "Could not save settings. Please try again."
+  },
+  "switchToDarkTheme": {
+    "message": "Switch to dark theme"
+  },
+  "switchToLightTheme": {
+    "message": "Switch to light theme"
+  },
+  "salaryValidation": {
+    "message": "Please enter a valid positive salary amount."
+  },
+  "weeklyHoursValidation": {
+    "message": "Please enter work hours between {min} and {max} hours per week."
+  },
+  "badgeHoursAbbreviation": {
+    "message": "hrs"
+  },
+  "tooltipSalaryTypeAnnual": {
+    "message": "annual"
+  },
+  "tooltipSalaryTypeMonthly": {
+    "message": "monthly"
+  },
+  "badgeTooltip": {
+    "message": "Equivalent to {currency}{price} based on your salary\nCalculated based on hourly rate of {currency}{hourlyRate}/{hourUnit} ({salaryType} salary: {currency}{salaryAmount}, {weeklyHours} {hoursUnit}/week)"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "extDescription": {
+    "message": "Ve los precios de Amazon en términos de tu tiempo de trabajo."
+  },
+  "popupTitle": {
+    "message": "TimeWorth"
+  },
+  "popupSubtitle": {
+    "message": "Ve cuánto cuestan tus compras en tiempo de trabajo."
+  },
+  "salaryPeriod": {
+    "message": "Periodo salarial"
+  },
+  "salaryPeriodSelector": {
+    "message": "Selector de periodo salarial"
+  },
+  "annual": {
+    "message": "Anual"
+  },
+  "monthly": {
+    "message": "Mensual"
+  },
+  "netSalaryLabel": {
+    "message": "Salario neto"
+  },
+  "currencySelector": {
+    "message": "Selector de moneda"
+  },
+  "netSalaryHelp": {
+    "message": "Ingresa tu salario neto (lo que realmente recibes)."
+  },
+  "weeklyHoursLabel": {
+    "message": "Horas de trabajo semanales"
+  },
+  "weeklyHoursSuffix": {
+    "message": "h"
+  },
+  "weeklyHoursHelp": {
+    "message": "Horas típicas trabajadas por semana."
+  },
+  "hourlyRateLabel": {
+    "message": "Tarifa por hora estimada"
+  },
+  "hourlyRateSuffix": {
+    "message": "h"
+  },
+  "saveButton": {
+    "message": "Guardar ajustes"
+  },
+  "successToast": {
+    "message": "¡Ajustes guardados correctamente!"
+  },
+  "saveErrorToast": {
+    "message": "No se pudieron guardar los ajustes. Inténtalo de nuevo."
+  },
+  "switchToDarkTheme": {
+    "message": "Cambiar a modo oscuro"
+  },
+  "switchToLightTheme": {
+    "message": "Cambiar a modo claro"
+  },
+  "salaryValidation": {
+    "message": "Ingresa un salario positivo válido."
+  },
+  "weeklyHoursValidation": {
+    "message": "Ingresa horas de trabajo entre {min} y {max} por semana."
+  },
+  "badgeHoursAbbreviation": {
+    "message": "h"
+  },
+  "tooltipSalaryTypeAnnual": {
+    "message": "anual"
+  },
+  "tooltipSalaryTypeMonthly": {
+    "message": "mensual"
+  },
+  "badgeTooltip": {
+    "message": "Equivale a {currency}{price} según tu salario\nCalculado con una tarifa por hora de {currency}{hourlyRate}/{hourUnit} (salario {salaryType}: {currency}{salaryAmount}, {weeklyHours} {hoursUnit}/semana)"
+  }
+}

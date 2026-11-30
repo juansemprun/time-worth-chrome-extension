@@ -1,40 +1,44 @@
 # TimeWorth Publication Checklist
 
-Use this checklist before submitting TimeWorth to the Chrome Web Store.
+Use this checklist before submitting TimeWorth to the Chrome Web Store. Listing copy, permission justifications, and privacy disclosures are tracked in [`CHROMEWEBSTORE.md`](../../CHROMEWEBSTORE.md).
 
 ## Required before submission
 
 - [x] Replace `[your contact email]` in the privacy policy.
-- [ ] Review the privacy policy for your jurisdiction and Chrome Web Store requirements.
+- [ ] Host `docs/publication/privacy-policy.md` at a live public URL and review it for your jurisdiction.
 - [x] Create final extension icons in the required Chrome Web Store sizes.
-- [ ] Create screenshots that show the popup and Amazon price badge.
-- [ ] Confirm the store listing short description, long description, category, and privacy wording.
-- [ ] Confirm there are no third-party font/resource requests before packaging, or update the privacy policy accordingly.
+- [ ] Refresh `assets/screenshots/settings.png` to match the updated popup UI (USD/EUR/CAD, inline validation, light/dark theme).
+- [ ] Confirm `CHROMEWEBSTORE.md` short description, detailed description, category, and privacy wording.
+- [x] Confirm there are no third-party font/resource requests in the extension build.
 - [ ] Complete the Chrome Web Store privacy declarations accurately.
-- [ ] Run the manual QA checklist below.
-- [ ] Package a clean ZIP for upload.
+- [ ] Run `node --test tests/*.test.js` and the manual QA checklist below.
+- [ ] Run `./package-extension.sh` to generate a clean ZIP for upload.
 
 ## Clean ZIP contents checklist
 
-Include only files needed by the extension at runtime:
+Include only files needed by the extension at runtime (handled automatically by `package-extension.sh`):
 
-- [ ] `manifest.json`
-- [ ] `popup.html`
-- [ ] `popup.css`
-- [ ] `popup.js`
-- [ ] `content.js`
-- [ ] `timeworth-calculations.js`
-- [ ] `timeworth-i18n.js`
-- [ ] Final icon files referenced by `manifest.json`, if added
+- [x] `manifest.json`
+- [x] `popup.html`
+- [x] `popup.css`
+- [x] `popup-theme.js`
+- [x] `popup.js`
+- [x] `content.js`
+- [x] `content.css`
+- [x] `timeworth-calculations.js`
+- [x] `timeworth-storage.js`
+- [x] `timeworth-i18n.js`
+- [x] `_locales/en/messages.json` and `_locales/es/messages.json`
+- [x] `assets/icons/icon-16.png`, `icon-32.png`, `icon-48.png`, `icon-128.png`
 
 Do not include development-only or publication-only files in the upload ZIP:
 
-- [ ] Exclude `docs/`
-- [ ] Exclude `assets/screenshots/` from the extension ZIP; upload screenshots separately in the Chrome Web Store dashboard.
-- [x] Exclude `openspec/`
-- [x] Exclude `.atl/`
-- [ ] Exclude `.git/` and Git metadata
-- [ ] Exclude local notes, screenshot drafts, and unused assets
+- [x] Exclude `docs/` and `CHROMEWEBSTORE.md`
+- [x] Exclude `assets/screenshots/` from the extension ZIP; upload screenshots separately in the Chrome Web Store dashboard.
+- [x] Exclude `tests/`
+- [x] Exclude `README.md`, `.agents/`, `skills-lock.json`, and `package-extension.sh`
+- [x] Exclude `.git/` and Git metadata
+- [x] Exclude local notes, screenshot drafts, and unused assets
 
 ## Manual QA checklist
 
@@ -70,8 +74,8 @@ Do not include development-only or publication-only files in the upload ZIP:
 ## Developer dashboard fields
 
 - [ ] Extension name: `TimeWorth`
-- [ ] Short description: choose one option from `chrome-web-store-listing.md`.
-- [ ] Detailed description: paste the long description from `chrome-web-store-listing.md`.
+- [ ] Short description: copy from `CHROMEWEBSTORE.md`.
+- [ ] Detailed description: paste the detailed description from `CHROMEWEBSTORE.md`.
 - [ ] Category: `Productivity`
 - [ ] Privacy policy URL: publish the privacy policy and paste the final URL.
 - [ ] Privacy declarations: declare only the data and permissions the extension actually uses.

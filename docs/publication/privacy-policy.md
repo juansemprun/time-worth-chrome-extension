@@ -1,6 +1,6 @@
 # TimeWorth Privacy Policy
 
-**Effective date:** June 24, 2026
+**Effective date:** November 30, 2026
 
 TimeWorth is a Chrome extension that helps you understand Amazon product prices in terms of your working time. It reads visible product prices on supported Amazon pages and calculates an estimated working-time equivalent using the salary and work-hours settings you provide.
 
@@ -38,9 +38,3 @@ TimeWorth requests the `storage` permission so it can save your settings and reu
 ## Contact
 
 If you have questions about this privacy policy, contact: juansemprun.dev@gmail.com.
-
-## Publisher note
-
-This privacy policy is provided as a clear starting point for publication. Before publishing, review it for accuracy, update the contact email, and confirm it satisfies the legal and marketplace requirements that apply in your jurisdiction.
-
-The current publication build is intended to use system fonts and no third-party font requests. Also confirm the final packaged extension does not load analytics or other external resources. If external resources are added later, update this policy before publishing.

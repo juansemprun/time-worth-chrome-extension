@@ -53,7 +53,16 @@ See the full policy in [`docs/publication/privacy-policy.md`](docs/publication/p
 
 ## Supported sites
 
-TimeWorth runs on supported Amazon domains declared in [`manifest.json`](manifest.json), including Amazon US, UK, Spain, Mexico, Canada, Germany, France, Italy, Japan, Brazil, Australia, India, and others.
+TimeWorth supports USD (`$`), EUR (`€`), and CAD (`CA$`) across the Amazon storefronts declared in [`manifest.json`](manifest.json):
+
+- `amazon.com` (US)
+- `amazon.ca` (Canada)
+- `amazon.es` (Spain)
+- `amazon.de` (Germany)
+- `amazon.fr` (France)
+- `amazon.it` (Italy)
+- `amazon.nl` (Netherlands)
+- `amazon.be` (Belgium)
 
 ## Local installation
 
@@ -65,6 +74,20 @@ To try the extension locally:
 4. Click **Load unpacked**.
 5. Select the project folder.
 
+## Development & testing
+
+Run the zero-dependency unit and wiring test suite with Node.js (v18+):
+
+```bash
+node --test tests/*.test.js
+```
+
+Build a clean Chrome Web Store upload package (`timeworth-v<version>.zip`) using only runtime files:
+
+```bash
+./package-extension.sh
+```
+
 ## Publication status
 
-TimeWorth is being prepared for Chrome Web Store publication. Publication copy, checklist, and privacy notes live in [`docs/publication`](docs/publication).
+TimeWorth is prepared for Chrome Web Store publication. Store listing metadata, permission justifications, and privacy disclosures live in [`CHROMEWEBSTORE.md`](CHROMEWEBSTORE.md) and [`docs/publication`](docs/publication).
